@@ -1,1 +1,1 @@
-Docs : [](https://github.com/Tobi406/Magiclands/wiki/Developer-Documentation)
+Docs : [_click here_](https://github.com/Tobi406/Magiclands/wiki/Developer-Documentation)
