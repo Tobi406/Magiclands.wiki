@@ -1,0 +1,1 @@
+[< Back](https://github.com/Tobi406/Magiclands/wiki)
