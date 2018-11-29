@@ -1,4 +1,4 @@
-# Developer Information _(BETA)_
+# Developer reference
 
 ### Scoreboards:
 
