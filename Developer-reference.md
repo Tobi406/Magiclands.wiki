@@ -2,7 +2,7 @@
 
 ### Scoreboards:
 
-All scoreboars beginn with "ml." this phrase is not listed in here.
+**All scoreboars beginn with "ml." . This phrase is not listed in here.**
 
 - "`timer`" Used for timing events.
 
