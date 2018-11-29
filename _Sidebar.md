@@ -1,0 +1,1 @@
+Docs : [](https://github.com/Tobi406/Magiclands/wiki/Developer-Documentation)
